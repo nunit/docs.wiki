@@ -4,6 +4,7 @@
 
 * [#180](https://github.com/nunit/nunit-vs-adapter/issues/180) Nunit 2 test adapter does not support Visual Studio 2019 
 * [#175](https://github.com/nunit/nunit-vs-adapter/issues/175) NuGet Package : Add `repository` metadata. Thanks to [MaximRouiller](https://github.com/MaximRouiller) for the PR
+* [#174](https://github.com/nunit/nunit-vs-adapter/issues/174)  NUnitTestAdapter 2.1.1 not working with Visual Studio 2017 15.8.0  
 
 #### Bugfixes
 * [#147](https://github.com/nunit/nunit-vs-adapter/issues/147) Fails to resolve assembly for base type of TestFixture if placed in a different dll
