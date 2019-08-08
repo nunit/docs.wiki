@@ -1,3 +1,20 @@
+#### NUnit3 Test Adapter for Visual Studio - Version 3.14 - August 8, 2019
+
+##### Features and Enhancements
+
+[609](https://github.com/nunit/nunit3-vs-adapter/issues/609) Request to change working directory from Windows/System32 to another directory
+and  [303](https://github.com/nunit/nunit3-vs-adapter/issues/303) Directory.GetCurrentDirectory is C:\WINDOWS\system32 for NUnit3TestAdapter.  If your currentdirectory points to either Windows directory or the Program Files folders, it will be redirected to your temp folder. 
+[621](https://github.com/nunit/nunit3-vs-adapter/issues/621) TestContext.Progress output
+[222](https://github.com/nunit/nunit3-vs-adapter/issues/222) NUnit3TestAdapter errors when running xUnit tests.  Thanks to [nvborisenko](https://github.com/nvborisenko) for the [Pull Request](https://github.com/nunit/nunit3-vs-adapter/pull/624)
+
+
+
+##### Resolved Issues
+[629](https://github.com/nunit/nunit3-vs-adapter/issues/629) NUnit3TestAdapter errors when running xUnit tests
+[630](https://github.com/nunit/nunit3-vs-adapter/issues/630) Assert.Multiple produces new tests in the report if inner assertions fail.  Thanks again to [nvborisenko](https://github.com/nvborisenko) for the [Pull Request](https://github.com/nunit/nunit3-vs-adapter/pull/631)
+
+---
+
 #### NUnit3 Test Adapter for Visual Studio - Version 3.13 - February 20, 2019
 
 This release focuses on producing NUnit test result XML which can be useful when you need reports using tools that support the NUnit format.  This can be enabled using [a new setting](https://github.com/nunit/docs/wiki/Tips-And-Tricks#testoutputxml) in the [runsettings file](https://marketplace.visualstudio.com/items?itemName=OsirisTerje.Runsettings-19151).  
