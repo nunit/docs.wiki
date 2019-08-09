@@ -15,6 +15,10 @@ and
 * [629](https://github.com/nunit/nunit3-vs-adapter/issues/629) NUnit3TestAdapter errors when running xUnit tests
 * [630](https://github.com/nunit/nunit3-vs-adapter/issues/630) Assert.Multiple produces new tests in the report if inner assertions fail.  Thanks again to [nvborisenko](https://github.com/nvborisenko) for the [Pull Request](https://github.com/nunit/nunit3-vs-adapter/pull/631)
 
+##### Comments
+
+This version also includes the latest version 3.10 of the NUnit.Engine.dll
+
 ---
 
 #### NUnit3 Test Adapter for Visual Studio - Version 3.13 - February 20, 2019
