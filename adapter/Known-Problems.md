@@ -20,5 +20,7 @@
 
 ### Issues with other tools
 
- * Versions of ReSharper earlier than the 8.2 version has an issue with the NuGet adapter, which will prevent NUnit tests from running. Make sure you have updated Reshaper to at least version 8.2.
+* Versions of ReSharper earlier than the 8.2 version has an issue with the NuGet adapter, which will prevent NUnit tests from running. Make sure you have updated Reshaper to at least version 8.2.
+
+* ReSharper version 2018.1 are not able to work with adapter versions >= 3.12.  This is fixed in 2018.3.  See [Issue638](https://github.com/nunit/nunit3-vs-adapter/issues/638) for details. 
 
