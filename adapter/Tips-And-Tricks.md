@@ -58,6 +58,7 @@ This setting is a diagnostic setting forwarded to NUnit, and not used by the ada
 
 #### NumberOfTestWorkers
 This  setting is sent to NUnit to determine how  [parallelization](https://github.com/nunit/docs/wiki/Parallelizable-Attribute) should be performed.  
+Note in particular that NUnit can either run directly or for parallel runs use queue of threads.  Set to 0, it will run directly, set to 1 it will use a queue with a single thread.  
 
 #### ShadowCopyFiles
 This setting is sent to NUnit to enable/disable shadow-copying. 
