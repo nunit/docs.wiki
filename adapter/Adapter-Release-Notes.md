@@ -1,3 +1,19 @@
+#### NUnit3 Test Adapter for Visual Studio - Version 3.15 - August 23, 2019
+
+This release is a major performance improvement release.  When used from Visual Studio, and used with a selection of tests, it will significantly speed up the discovery of those.  Note that discovery is also a part of the execution, so you will also see the performance improvement for execution.  It will be mostly noticable when you have a large set of tests.  
+
+##### Features and Enhancements
+
+* [529](https://github.com/nunit/nunit3-vs-adapter/issues/529)  Use framework prefilter for massive perf improvement when running fraction of tests.  Thanks to [MatthewBeardmore](https://github.com/MatthewBeardmore) for the [Pull request](https://github.com/nunit/nunit3-vs-adapter/pull/553) and patience
+
+##### Resolved Issues
+
+* [645](https://github.com/nunit/nunit3-vs-adapter/issues/645) NUnit3TestAdapter 3.14.0 includes NUnit3.TestAdapter.dll versioned 3.13.  Version number of dll corrected to match package version 3.15
+* [580](https://github.com/nunit/nunit3-vs-adapter/issues/580) Fix licenseUrl in nuspec, will be deprecated 
+
+
+---
+
 #### NUnit3 Test Adapter for Visual Studio - Version 3.14 - August 8, 2019
 
 ##### Features and Enhancements
