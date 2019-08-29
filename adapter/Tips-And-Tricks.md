@@ -25,6 +25,7 @@ The following options are available:
 |[TestOutputXml](#TestOutputXml)|string|specify directory|Test Result Xml output folder|
 |[DumpXmlTestDiscovery](#DumpXmlTestDiscovery-and-DumpXmlTestResults)|bool|Enable dumping of NUnit discovery response xml|false|
 |[DumpXmlTestResults](#DumpXmlTestDiscovery-and-DumpXmlTestResults)|bool|Enable dumping of NUnit execution response xml|false|
+|[PreFilter](#PreFilter|bool|Enable prefiltering to increase performance for Visual Studio testing|false|
 |[ShowInternalProperties](#ShowInternalProperties)| bool | Turn on showing internal NUnit properties in Test Explorer| false|
 
 
@@ -52,6 +53,8 @@ The folder can be
 
 1) An absolute path
 2) A relative path, which is then relative to either WorkDirectory, or if this is not specified, relative to the current directory, as defined by .net runtime.
+
+*(From version 3.12)*
 
 #### InternalTraceLevel
 This setting is a diagnostic setting forwarded to NUnit, and not used by the adapter itself.  For further information see the [NUnit Tracelevel documentation](https://github.com/nunit/docs/wiki/Internal-Trace-Spec)
@@ -87,6 +90,22 @@ This setting is used by the adapter to signal to the VSTest.Execution engine to 
 These settings are used to dump the output from NUnit, as it is received by the adapter, before any processing in the adapter is done, to disk.  It is part of the diagnostics tools for the adapter. 
 You can find the files under your current outputfolder, in a subfolder named Dump. 
 (Note: This is not the same as the TestResults folder, this data is not testresults, but diagnostics dumps)
+
+#### PreFilter
+A prefilter will improve performance when testing a selection of tests from the Test Explorer.  It is default off, because there are issues in certain cases, see below. If you **don't** have any of the cases below, you can turn PreFilter on. 
+* Your code contains a SetupFixture  [#649](https://github.com/nunit/nunit3-vs-adapter/issues/649)
+* Your code uses a TestCaseSource and uses SetName to set the display name instead of SetArgDisplayNames [#650](https://github.com/nunit/nunit3-vs-adapter/issues/650) 
+* You are using a version of NUnit lower than 3.11  [#648](https://github.com/nunit/nunit3-vs-adapter/issues/648)
+
+If you just need to add this, you can add a runsettings file (any filename, extension .runsettings) containing:
+```
+<RunSettings>
+   <NUnit>
+       <PreFilter>true</PreFilter>
+   </NUnit>
+</RunSettings>
+```
+*(From version 3.15.1)*
 
 
 #### ShowInternalProperties

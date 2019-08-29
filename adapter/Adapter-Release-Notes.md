@@ -1,3 +1,18 @@
+#### NUnit3 Test Adapter for Visual Studio - Version 3.15.1 - August 30, 2019
+
+This is a hotfix release due to some issues with special cases in NUnit, causing the tests to not run.
+The major difference is that this release makes PreFiltering which was introduced in 3.15, optional - and default off. It can be enabled by setting PreFilter to true in a runsettings file.
+
+#### Resolved Issues
+
+* [651](https://github.com/nunit/nunit3-vs-adapter/issues/651)  Add featureflag to enable/disable pre-filtering.  This one contains the links to the issues below:
+
+* [648](https://github.com/nunit/nunit3-vs-adapter/issues/648) NUnit3TestAdapter 3.15.0 fails to run test: "NUnit failed to load" (when using NUnit framework  less than version 3.11)
+* [649](https://github.com/nunit/nunit3-vs-adapter/issues/649) NUnit3TestAdapter 3.15 OneTimeSetUp not working anymore  (When a SetupFixture is being used)
+* [650](https://github.com/nunit/nunit3-vs-adapter/issues/650) NUnit3TestAdapter 3.15 not running tests with custom TestCaseSource (when using SetName instead of SetArgDisplayNames)
+
+---
+
 #### NUnit3 Test Adapter for Visual Studio - Version 3.15 - August 23, 2019
 
 This release is a major performance improvement release.  When used from Visual Studio, and used with a selection of tests, it will significantly speed up the discovery of those.  Note that discovery is also a part of the execution, so you will also see the performance improvement for execution.  It will be mostly noticable when you have a large set of tests.  
