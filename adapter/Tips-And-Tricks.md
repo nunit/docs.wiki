@@ -25,7 +25,7 @@ The following options are available:
 |[TestOutputXml](#TestOutputXml)|string|specify directory|Test Result Xml output folder|
 |[DumpXmlTestDiscovery](#DumpXmlTestDiscovery-and-DumpXmlTestResults)|bool|Enable dumping of NUnit discovery response xml|false|
 |[DumpXmlTestResults](#DumpXmlTestDiscovery-and-DumpXmlTestResults)|bool|Enable dumping of NUnit execution response xml|false|
-|[PreFilter](#PreFilter|bool|Enable prefiltering to increase performance for Visual Studio testing|false|
+|[PreFilter](#PreFilter)|bool|Enable prefiltering to increase performance for Visual Studio testing|false|
 |[ShowInternalProperties](#ShowInternalProperties)| bool | Turn on showing internal NUnit properties in Test Explorer| false|
 
 
