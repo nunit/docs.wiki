@@ -20,7 +20,6 @@ The following options are available:
 |[RandomSeed](#RandomSeed) int | seed integer| random|
 |[DefaultTimeout](#DefaultTimeout)|int|timeout in mS, 0 means infinite|0|
 |[DefaultTestNamePattern](#DefaultTestNamePattern)|string|Pattern for display name|{m}{a}|
-|[DomainUsage](#DomainUsage)|string| None, Single, Multiple|Single|
 |[WorkDirectory](#WorkDirectory)|string|specify directory|Test assembly location|
 |[TestOutputXml](#TestOutputXml)|string|specify directory|Test Result Xml output folder|
 |[DumpXmlTestDiscovery](#DumpXmlTestDiscovery-and-DumpXmlTestResults)|bool|Enable dumping of NUnit discovery response xml|false|
