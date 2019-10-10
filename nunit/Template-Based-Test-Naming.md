@@ -45,7 +45,9 @@ This leads to test names like:
 
 #### Modifying the Name Format
 
-The SetName property of TestCaseData allow setting the format string for the individual test case. So long as no format specifiers are used in the name, there will be no change in how this works. Any format specifier will trigger regeneration of the test name according to what is provided. For example, if the user wishes to specify only the argument portion of the name of a test method, while retaining the method name, the name could be set to
+The `SetName` method of `TestCaseData` allows setting the name of an individual test case. In normal use, the provided string simply becomes the name of the test.
+
+However, if one of the template format specifiers is used in the argument to `SetName`, the name is regenerated using that format. For example, if the user wishes to specify only the argument portion of the name of a test method, while still retaining the method name, the name could be set to
 
 ```
          {m}(User argument)
