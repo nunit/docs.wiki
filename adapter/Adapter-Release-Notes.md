@@ -1,9 +1,31 @@
+#### NUnit3 Test Adapter for Visual Studio - Version 3.16.0 - November 5, 2019
+
+This release has two major changes included.  
+
+1  The support for .Net Core 1.* has been removed.  This is done to open up more functionality for the later .net core versions.  Also, since .net core 1.* is no longer supported by Microsoft, we decided to remove the support too.  If you do have .net core 1.* solutions and can't upgrade, you should stay with the the adapter 3.15.1 or lower.  The change also means we now support dump files in .net core :-)
+
+2  The filter syntax issues we've had with special names and characters have been solved, thanks to excellent work by [John M.Wright](https://github.com/johnmwright).  The filter syntax is now closer to a correct FQN (Full Qualified Name), but this might cause some issues with your own filter in some rare cases.  The fix done resolves a lot of issues, all of them listed below.  For a detailed explanation of what has been done, see the [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668).  
+
+##### Resolved issues
+
+###### All the following are solved by [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668).  
+
+* [622](https://github.com/nunit/nunit3-vs-adapter/issues/622)  An exception occurred while invoking executor 'executor://nunit3testexecutor/': Incorrect format for TestCaseFilter Error: Missing ')'
+* [549](https://github.com/nunit/nunit3-vs-adapter/issues/549) Invalid characters in test name breaks test runner
+* [607](https://github.com/nunit/nunit3-vs-adapter/issues/607) VS Test Explorer does not show results for test cases that have custom names
+* [613](https://github.com/nunit/nunit3-vs-adapter/issues/613) TestCaseSource tests get wrongly displayed
+* [672](https://github.com/nunit/nunit3-vs-adapter/issues/672) VS Test Explorer fails to run tests with test cases mocked with NSubstitute
+
+##### The following is also resolved, but can't repro the original
+
+* [582](https://github.com/nunit/nunit3-vs-adapter/issues/582) TestCase with enclosed double quotes error
+
 #### NUnit3 Test Adapter for Visual Studio - Version 3.15.1 - August 30, 2019
 
 This is a hotfix release due to some issues with special cases in NUnit, causing the tests to not run.
 The major difference is that this release makes PreFiltering which was introduced in 3.15, optional - and default off. It can be enabled by setting PreFilter to true in a runsettings file.
 
-#### Resolved Issues
+##### Resolved Issues
 
 * [651](https://github.com/nunit/nunit3-vs-adapter/issues/651)  Add featureflag to enable/disable pre-filtering.  This one contains the links to the issues below:
 
@@ -56,13 +78,11 @@ This version also includes the latest version 3.10 of the NUnit.Engine.dll
 
 This release focuses on producing NUnit test result XML which can be useful when you need reports using tools that support the NUnit format.  This can be enabled using [a new setting](https://github.com/nunit/docs/wiki/Tips-And-Tricks#testoutputxml) in the [runsettings file](https://marketplace.visualstudio.com/items?itemName=OsirisTerje.Runsettings-19151).  
 
-The VSIX is also made compatible with the upcoming VS 2019. Please note support for the VSIX is being deprecated in Visual Studio, and we strongly recommend you to change your test projects to use the [NuGet adapter version](https://www.nuget.org/packages/NUnit3TestAdapter/). 
+The VSIX is also made compatible with the upcoming VS 2019. Please note support for the VSIX is being deprecated in Visual Studio, and we strongly recommend you to change your test projects to use the [NuGet adapter version](https://www.nuget.org/packages/NUnit3TestAdapter/).
 
-The [NUnit internal properties](https://github.com/nunit/nunit/blob/master/src/NUnitFramework/framework/Internal/PropertyNames.cs) have been "over-populating" in the Test Explorer.  These are now filtered out, although you may still see these when you have [Source Based Discovery (SBD)](https://docs.microsoft.com/en-us/visualstudio/test/test-explorer-faq?view=vs-2017) turned on (which is the default in VS).  Once you have run, they will be gone. We expect this part of the issue (SBD) to be fixed in VS. 
+The [NUnit internal properties](https://github.com/nunit/nunit/blob/master/src/NUnitFramework/framework/Internal/PropertyNames.cs) have been "over-populating" in the Test Explorer.  These are now filtered out, although you may still see these when you have [Source Based Discovery (SBD)](https://docs.microsoft.com/en-us/visualstudio/test/test-explorer-faq?view=vs-2017) turned on (which is the default in VS).  Once you have run, they will be gone. We expect this part of the issue (SBD) to be fixed in VS.
 
-If you still want to see the properties, you can enable that again setting a runsettings property [ShowInternalProperties]() to true. 
-
-
+If you still want to see the properties, you can enable that again setting a runsettings property [ShowInternalProperties]() to true.
 
 ##### Enhancements
 
@@ -77,6 +97,7 @@ If you still want to see the properties, you can enable that again setting a run
 * [600](https://github.com/nunit/nunit3-vs-adapter/issues/600)  TestOutputXml setting ignored on netcore2.1, works on net461
 
 ##### Other fixes
+
 * [599](https://github.com/nunit/nunit3-vs-adapter/issues/599)   Url in the repo header pointing to [nunit.org](https://nunit.org) changed to https, also some other similar changes other places.  Thanks to [Julian Verdurmen](https://github.com/304NotModified) for fixing these. 
 
 ---
