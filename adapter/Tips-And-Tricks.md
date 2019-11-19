@@ -63,7 +63,7 @@ This  setting is sent to NUnit to determine how  [parallelization](https://githu
 Note in particular that NUnit can either run directly or for parallel runs use queue of threads.  Set to 0, it will run directly, set to 1 it will use a queue with a single thread.  
 
 #### ShadowCopyFiles
-This setting is sent to NUnit to enable/disable shadow-copying. 
+This setting is sent to NUnit to enable/disable shadow-copying.
 
 #### Verbosity
 This controls the outputs from the adapter to the Visual Studio Output/Tests window.
@@ -86,14 +86,14 @@ It has the following actual levels:
 This setting is used by the adapter to signal to the VSTest.Execution engine to keep running after the tests have finished running.  This can speed up execution of subsequent test runs, as the execution engine already is loaded, but running the risks of either holding onto test assemblies and having some tests not properly cleaned out.   The settings is the same as using the Visual Studio  Test/Test Settings/Keep Test Execution Engine running. 
 
 #### DumpXmlTestDiscovery and DumpXmlTestResults
-These settings are used to dump the output from NUnit, as it is received by the adapter, before any processing in the adapter is done, to disk.  It is part of the diagnostics tools for the adapter. 
-You can find the files under your current outputfolder, in a subfolder named Dump. 
+These settings are used to dump the output from NUnit, as it is received by the adapter, before any processing in the adapter is done, to disk.  It is part of the diagnostics tools for the adapter.
+You can find the files under your current outputfolder, in a subfolder named Dump.
 (Note: This is not the same as the TestResults folder, this data is not testresults, but diagnostics dumps)
 
 #### PreFilter
-A prefilter will improve performance when testing a selection of tests from the Test Explorer.  It is default off, because there are issues in certain cases, see below. If you **don't** have any of the cases below, you can turn PreFilter on. 
+A prefilter will improve performance when testing a selection of tests from the Test Explorer.  It is default off, because there are issues in certain cases, see below. If you **don't** have any of the cases below, you can turn PreFilter on.
 * Your code contains a SetupFixture  [#649](https://github.com/nunit/nunit3-vs-adapter/issues/649)
-* Your code uses a TestCaseSource and uses SetName to set the display name instead of SetArgDisplayNames [#650](https://github.com/nunit/nunit3-vs-adapter/issues/650) 
+* Your code uses a TestCaseSource and uses SetName to set the display name instead of SetArgDisplayNames [#650](https://github.com/nunit/nunit3-vs-adapter/issues/650)
 * You are using a version of NUnit lower than 3.11  [#648](https://github.com/nunit/nunit3-vs-adapter/issues/648)
 
 If you just need to add this, you can add a runsettings file (any filename, extension .runsettings) containing:
@@ -122,7 +122,7 @@ The BasePath is a .NET thing. It's the base directory where assemblies are searc
 ## NUnit 2.x
 
 
-### Registry Settings 
+### Registry Settings
 
 Certain settings in the registry affect how the adapter runs. All these settings are added by using RegEdit under the key **HKCU\Software\nunit.org\VSAdapter**.
 

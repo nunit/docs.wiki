@@ -8,14 +8,17 @@
 
 4. Startup performance is substantially improved but is still slower than using NUnit directly.
 
-5. A VSIX adapter of older version will be used regardless of version of NuGet adapter.
+5. Applies to pre-VS2017:  A VSIX adapter of older version will be used regardless of version of NuGet adapter.
 
    Workaround: Make sure you have upgraded VSIX adapter to latest version, or uninstalled it if you have the NuGet adapter in a solution. The adapter will display its version number in the Output window under Tests.
+
+   Avoid using the VSIX adapter for VS2017 and upwards.  It is being deprecated, but is still supported optionally in VS2019.
    
 6. Visual Studio 2017 Live Unit Testing require NUnit3.  The NUnit2 adapter doesn't support Live Unit Testing.
 
 7. `Exception: Could not load file or assembly 'nunit.engine'` - Is caused by an incomplete copy of the adapter in the Visual Studio cache. Close Visual Studio and delete `C:\Users\username\AppData\Local\Temp\VisualStudioTestExplorerExtensions\NUnit3TestAdapter.{{version}}`
 
+8. From version 16.2 (Visual Studio 2019) the Explicit keyword is no longer explicitly supported by Visual Studio.  If you want to use it, it does exist as a Category also, so you can use it as a category filter. 
 
 
 ### Issues with other tools
