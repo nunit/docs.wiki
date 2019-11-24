@@ -50,7 +50,7 @@ class SetUp methods before those in the derived classes.
    separate classes in the inheritance hierarchy, the order in which they
    are executed is not guaranteed.
 
-2. SetUp methods may be async if running under .NET 4.0 or higher.
+2. You may specify an async method (`async` keyword in c#) if necessary, when running under .NET 4.0 or higher.
 
 #### See also...
 
