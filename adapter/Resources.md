@@ -1,6 +1,6 @@
 #### Further information
 
-For more information see the blogs by [Charlie Poole](http://nunit.com/blogs/), [Rob Prouse](http://www.alteridem.net/) and [Terje Sandstrom](http://geekswithblogs.net/terje/Default.aspx)
+For more information see the blogs by [Charlie Poole](http://nunit.com/blogs/), [Rob Prouse](http://www.alteridem.net/) and [Terje Sandstrom](http://hermit.no)
 
 The MSDN ALM blog post series on _How to Manage Unit Tests in Visual Studio 2012 Update 1_ is useful for later versions as well:
 
