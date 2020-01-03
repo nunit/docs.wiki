@@ -1,24 +1,40 @@
-#### NUnit3 Test Adapter for Visual Studio - Version 3.16.0 - November 5, 2019
+#### NUnit3 Test Adapter for Visual Studio - Version 3.16.0 - January 3, 2020
 
-This release has two major changes included.  
+This release has three major changes.  
 
-1  The support for .Net Core 1.* has been removed.  This is done to open up more functionality for the later .net core versions.  Also, since .net core 1.* is no longer supported by Microsoft, we decided to remove the support too.  If you do have .net core 1.* solutions and can't upgrade, you should stay with the the adapter 3.15.1 or lower.  The change also means we now support dump files in .net core :-)
+1  The support for .Net Core 1.* has been removed.  This is done to open up more functionality for the later .net core versions.  Also, since .net core 1.* is no longer supported by Microsoft, we decided to remove the support too.  If you do have .net core 1.* solutions and can't upgrade, you should stay with the the adapter 3.15.1 or lower.  The change also means we now support dump files in .net core :-).  It also means the total size of the package has been reduced by around 30%.
 
-2  The filter syntax issues we've had with special names and characters have been solved, thanks to excellent work by [John M.Wright](https://github.com/johnmwright).  The filter syntax is now closer to a correct FQN (Full Qualified Name), but this might cause some issues with your own filter in some rare cases.  The fix done resolves a lot of issues, all of them listed below.  For a detailed explanation of what has been done, see the [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668).  
+2  The filter syntax issues we've had with special names and characters have been mostly solved, thanks to excellent work by [John M.Wright](https://github.com/johnmwright).  The filter syntax is now closer to a correct FQN (Full Qualified Name), but this might cause some issues with your own filter in some rare cases.  The fix done resolves a lot of issues, all of them listed below.  For a detailed explanation of what has been done, see the [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668).
+
+3 You can now use the NUnit filter syntax, either from command line or through settings in the runsettinsg file. This was due to an idea by [Michael Letterle](https://github.com/mletterle) and a subsequent implementation [Pull Request #669](https://github.com/nunit/nunit3-vs-adapter/pull/669).  Michael also wrote [a great blogpost](http://blog.prokrams.com/2019/12/16/nunit3-filter-dotnet/) to explain how this works, and how he arrived at the solution.  For more information see the [NUnit Test Selection Language](https://github.com/nunit/docs/wiki/Test-Selection-Language)
 
 ##### Resolved issues
 
-###### All the following are solved by [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668).  
+###### All the following are solved by [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668)  
 
 * [622](https://github.com/nunit/nunit3-vs-adapter/issues/622)  An exception occurred while invoking executor 'executor://nunit3testexecutor/': Incorrect format for TestCaseFilter Error: Missing ')'
 * [549](https://github.com/nunit/nunit3-vs-adapter/issues/549) Invalid characters in test name breaks test runner
 * [607](https://github.com/nunit/nunit3-vs-adapter/issues/607) VS Test Explorer does not show results for test cases that have custom names
 * [613](https://github.com/nunit/nunit3-vs-adapter/issues/613) TestCaseSource tests get wrongly displayed
 * [672](https://github.com/nunit/nunit3-vs-adapter/issues/672) VS Test Explorer fails to run tests with test cases mocked with NSubstitute
+* [644](https://github.com/nunit/nunit3-vs-adapter/issues/644) Test Explorer shows excess class name for tests with multiple TestCaseAttribute
+* [615](https://github.com/nunit/nunit3-vs-adapter/issues/515) Dynamic TestCaseSource from reflection are not listed as sub-tests of the test method
+
+###### The following are resolved (fully or partially) by [Pull Request #669](https://github.com/nunit/nunit3-vs-adapter/pull/669)
+
+* [655](https://github.com/nunit/nunit3-vs-adapter/issues/655)  How to run parameterized NUnit tests on .NET Core?
+* [425](https://github.com/nunit/nunit3-vs-adapter/issues/425)  Partly resolved using NUnit Test Selection Language. Run only specific tests when using dotnet test?
 
 ##### The following is also resolved, but can't repro the original
 
 * [582](https://github.com/nunit/nunit3-vs-adapter/issues/582) TestCase with enclosed double quotes error
+
+
+##### Other resolved issues
+
+* [679](https://github.com/nunit/nunit3-vs-adapter/issues/679) Build.cake does not work in a pure visual studio preview installation.  Fixed by [PR #680](https://github.com/nunit/nunit3-vs-adapter/pull/680) by [Ove Bastiansen](https://github.com/ovebastiansen)
+
+----
 
 #### NUnit3 Test Adapter for Visual Studio - Version 3.15.1 - August 30, 2019
 
@@ -33,7 +49,7 @@ The major difference is that this release makes PreFiltering which was introduce
 * [649](https://github.com/nunit/nunit3-vs-adapter/issues/649) NUnit3TestAdapter 3.15 OneTimeSetUp not working anymore  (When a SetupFixture is being used)
 * [650](https://github.com/nunit/nunit3-vs-adapter/issues/650) NUnit3TestAdapter 3.15 not running tests with custom TestCaseSource (when using SetName instead of SetArgDisplayNames)
 
----
+----
 
 #### NUnit3 Test Adapter for Visual Studio - Version 3.15 - August 23, 2019
 
