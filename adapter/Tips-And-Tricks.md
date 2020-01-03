@@ -26,6 +26,7 @@ The following options are available:
 |[DumpXmlTestResults](#DumpXmlTestDiscovery-and-DumpXmlTestResults)|bool|Enable dumping of NUnit execution response xml|false|
 |[PreFilter](#PreFilter)|bool|Enable prefiltering to increase performance for Visual Studio testing|false|
 |[ShowInternalProperties](#ShowInternalProperties)| bool | Turn on showing internal NUnit properties in Test Explorer| false|
+|[Where](#Where)|string| NUnit Filter expression|
 
 
 ### Visual Studio templates for runsettings
@@ -108,8 +109,20 @@ If you just need to add this, you can add a runsettings file (any filename, exte
 
 
 #### ShowInternalProperties
-The [NUnit internal properties](https://github.com/nunit/nunit/blob/master/src/NUnitFramework/framework/Internal/PropertyNames.cs) have been "over-populating" in the Test Explorer.  These are default filtered out, although you may still see these when you have [Source Based Discovery (SBD)](https://docs.microsoft.com/en-us/visualstudio/test/test-explorer-faq?view=vs-2017) turned on (which is the default in VS).  Once you have run test execution, they will be gone. We expect this part of the issue (SBD) to be fixed in VS.  If you still want to see them, set this property to true. 
+The [NUnit internal properties](https://github.com/nunit/nunit/blob/master/src/NUnitFramework/framework/Internal/PropertyNames.cs) have been "over-populating" in the Test Explorer.  These are default filtered out, although you may still see these when you have [Source Based Discovery (SBD)](https://docs.microsoft.com/en-us/visualstudio/test/test-explorer-faq?view=vs-2017) turned on (which is the default in VS).  Once you have run test execution, they will be gone. We expect this part of the issue (SBD) to be fixed in VS.  If you still want to see them, set this property to true.
 
+#### Where
+A NUnit Test Selection Language filter can be added to the runsettings file.  The details are described in **[this blogpost](http://blog.prokrams.com/2019/12/16/nunit3-filter-dotnet/)**
+
+Using the runsettings should be like:
+
+```xml
+<RunSettings>
+    <NUnit>
+        <Where>cat == SomeCategory or method == SomeMethodName or namespace == My.Name.Space or name == 'TestMethod(5)'</Where>
+    </NUnit>
+</RunSettings>
+```
 
 #### Some further information on directories (From [comment on issue 575](https://github.com/nunit/nunit3-vs-adapter/issues/575#issuecomment-445786421) by [Charlie](https://github.com/CharliePoole) )
 
