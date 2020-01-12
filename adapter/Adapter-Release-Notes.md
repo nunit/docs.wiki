@@ -1,3 +1,21 @@
+
+#### NUnit3 Test Adapter for Visual Studio - Version 3.16.1 - January 16, 2020
+
+This release is a hotfix release intended to fix three major issues:
+
+* [686](https://github.com/nunit/nunit3-vs-adapter/issues/686) NUnit3TestAdapter3.16. dotnet filter argument is not applied
+* [690](https://github.com/nunit/nunit3-vs-adapter/issues/690) Can run only one test case from combinatorial test 
+* [692](https://github.com/nunit/nunit3-vs-adapter/issues/692) NUnit Test Adaptor 3.16.0 never displays results of test under Visual Studio 2015
+
+Together with these, the following issues are changed:
+
+* [676](https://github.com/nunit/nunit3-vs-adapter/issues/676)  Test cases are skipped with TestCaseSource under Visual Studio 2019.  This works under 3.16.0, but need the changes below in a runsettings file under 3.16.1
+
+Note that this hotfix changes some of the new defaults introduced in 3.16.0.  
+These can be set back using the two new runsettings [UseParentFQNForParametrizedTests](https://github.com/nunit/docs/wiki/Tips-And-Tricks#UseParentFQNForParametrizedTests) and [UseNUnitIdforTestCaseId](https://github.com/nunit/docs/wiki/Tips-And-Tricks#UseNUnitIdforTestCaseId)
+
+----
+
 #### NUnit3 Test Adapter for Visual Studio - Version 3.16.0 - January 3, 2020
 
 This release has three major changes.  
