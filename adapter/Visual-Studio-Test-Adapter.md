@@ -13,3 +13,6 @@ Releases of Visual Studio prior to VS 2012 did not have the ability to directly 
 [Download Pre-release versions](https://www.myget.org/feed/nunit/package/nuget/NUnit3TestAdapter
 )
 
+The adapter is delivered as a nuget package, to be installed into all test projects.  
+
+*Note there is also a VSIX extension version, which was used earlier for Visual Studio. The support for this has been deprecated, allthough it still works. The recommondation is to avoid this and use the nuget version.*
