@@ -20,7 +20,7 @@ These can be set back using the two new runsettings [UseParentFQNForParametrized
 
 This release has three major changes.  
 
-1. The support for .NET Core 1.* has been removed.  This is done to open up more functionality for the later .net core versions.  Also, since .NET Core 1.* is no longer supported by Microsoft, we decided to remove the support too.  If you do have .NET Core 1.* solutions and can't upgrade, you should stay with the the adapter 3.15.1 or lower.  The change also means we now support dump files in .NET Core :-).  It also means the total size of the package has been reduced by around 30%.
+1. The support for .NET Core 1.* has been removed.  This is done to open up more functionality for the later .NET Core versions.  Also, since .NET Core 1.* is no longer supported by Microsoft, we decided to remove the support too.  If you do have .NET Core 1.* solutions and can't upgrade, you should stay with the the adapter 3.15.1 or lower.  The change also means we now support dump files in .NET Core :-).  It also means the total size of the package has been reduced by around 30%.
 
 2. The filter syntax issues we've had with special names and characters have been mostly solved, thanks to excellent work by [John M.Wright](https://github.com/johnmwright).  The filter syntax is now closer to a correct FQN (Full Qualified Name), but this might cause some issues with your own filter in some rare cases.  The fix done resolves a lot of issues, all of them listed below.  For a detailed explanation of what has been done, see the [Pull Request #668](https://github.com/nunit/nunit3-vs-adapter/pull/668).
 
