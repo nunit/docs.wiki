@@ -1,3 +1,49 @@
+#### NUnit Console 3.11 - January 26, 2020
+
+This release fixes a range of minor bugs, and includes a significant amount of internal restructuring work. In future, this will enable improved .NET Standard support in the engine, and a .NET Core build of the console.
+
+ * [22](https://github.com/nunit/nunit-console/issues/22) Engine modifies TestPackage
+ * [53](https://github.com/nunit/nunit-console/issues/53) Add project element to top-level sub-project before merging
+ * [181](https://github.com/nunit/nunit-console/issues/181) XSLT Transform not honoring --encoding value
+ * [336](https://github.com/nunit/nunit-console/issues/336) Should legacyCorruptedStateExceptionsPolicy enabled=true in nunit3-console.exe.config?
+ * [386](https://github.com/nunit/nunit-console/issues/386) nUnit project loader does not work when --inprocess is set
+ * [453](https://github.com/nunit/nunit-console/issues/453) build-mono-docker.ps1 fails to run out the box
+ * [514](https://github.com/nunit/nunit-console/issues/514) Add higher-level unit tests for structure of TestRunners
+ * [586](https://github.com/nunit/nunit-console/issues/586) Create Separate Addin File for the Engine NuGet Package
+ * [588](https://github.com/nunit/nunit-console/issues/588) licenseUrl in NuGet packages are deprecated
+ * [591](https://github.com/nunit/nunit-console/issues/591) Release 3.10 merge
+ * [592](https://github.com/nunit/nunit-console/issues/592) Add status badge from Azure pipelines
+ * [594](https://github.com/nunit/nunit-console/issues/594) Fixed typos in release notes
+ * [595](https://github.com/nunit/nunit-console/issues/595) Clean extension dir before running FetchExtensions task
+ * [603](https://github.com/nunit/nunit-console/issues/603) Engine returns assembly-level test-suite event twice
+ * [605](https://github.com/nunit/nunit-console/issues/605) Trailing \ in --work argument causes agent to crash
+ * [607](https://github.com/nunit/nunit-console/issues/607) Unload + Load changes TestPackage IDs
+ * [611](https://github.com/nunit/nunit-console/issues/611) Set DisableImplicitNuGetFallbackFolder and bump Ubuntu on Travis
+ * [612](https://github.com/nunit/nunit-console/issues/612) Fix logging when including exception
+ * [617](https://github.com/nunit/nunit-console/issues/617) Consider expanding projects before building ITestRunner structure
+ * [625](https://github.com/nunit/nunit-console/issues/625) [Feature] Extend <start-run> data for ITestEventListener
+ * [628](https://github.com/nunit/nunit-console/issues/628) [Question] Possible to set both labels=After and labels=Before
+ * [634](https://github.com/nunit/nunit-console/issues/634) Remove unnecessary stream creation in XML Transform writer
+ * [635](https://github.com/nunit/nunit-console/issues/635) Remove all #regions from codebase
+ * [636](https://github.com/nunit/nunit-console/issues/636) Labels option: Rename On as OnOutputOnly, and deprecate On and All
+ * [637](https://github.com/nunit/nunit-console/issues/637) Refactor RunnerSelectionTests
+ * [639](https://github.com/nunit/nunit-console/issues/639) Engine initializes DriverService too early
+ * [667](https://github.com/nunit/nunit-console/issues/667) Console Runner loads wrong .NET framework version when executing tests from multiple assemblies at once
+ * [669](https://github.com/nunit/nunit-console/issues/669) nunit.console-runner-with-extensions.nuspec: Remove outdated release notes
+ * [671](https://github.com/nunit/nunit-console/issues/671) Manually updated .NET Core SDK on Linux build
+ * [681](https://github.com/nunit/nunit-console/issues/681) Display path and version of extension assemblies
+ * [683](https://github.com/nunit/nunit-console/issues/683) Safely encapsulating the atomic agent database operations
+ * [684](https://github.com/nunit/nunit-console/issues/684) Split engine into upper and lower parts
+ * [691](https://github.com/nunit/nunit-console/issues/691) Sign NuGet Packages and msi
+ * [693](https://github.com/nunit/nunit-console/issues/693) Update Engine tests to run on LTS .NET Core version
+ * [696](https://github.com/nunit/nunit-console/issues/696) Minimal compilation/test of .NET Core Console
+ * [698](https://github.com/nunit/nunit-console/issues/698) Update NUnit v2 driver extension in combined packages
+ * [703](https://github.com/nunit/nunit-console/issues/703) Update Console options for .NET Core Console build
+ * [704](https://github.com/nunit/nunit-console/issues/704) Agent in nupkg should not be referenced and causes warnings in consuming projects
+ * [706](https://github.com/nunit/nunit-console/issues/706) build.cake maintenance
+ * [707](https://github.com/nunit/nunit-console/issues/707) Set agent to reference core and not full engine
+ * [713](https://github.com/nunit/nunit-console/issues/713) Engine will not recognize .NET Framework versions beyond 4.5
+
 #### NUnit Console 3.10 - March 24, 2019
 
 This release merges the .NET Standard version of the engine back into the nunit.engine
