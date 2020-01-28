@@ -27,8 +27,9 @@ The following options are available:
 |[PreFilter](#PreFilter)|bool|Enable prefiltering to increase performance for Visual Studio testing|false|
 |[ShowInternalProperties](#ShowInternalProperties)| bool | Turn on showing internal NUnit properties in Test Explorer| false|
 |[Where](#Where)|string| NUnit Filter expression|
-|[UseParentFQNForParametrizedTests](UseParentFQNForParametrizedTests)|bool|Enable parent as FQN for parametrized tests|false|
+|[UseParentFQNForParametrizedTests](#UseParentFQNForParametrizedTests)|bool|Enable parent as FQN for parametrized tests|false|
 |[UseNUnitIdforTestCaseId](#UseNUnitIdforTestCaseId)|bool|Uses NUnit test id as VSTest Testcase Id, instead of FUllyQualifiedName|false|
+|[ConsoleOut](#ConsoleOut)|int|Sends standard console output to the output window|1|
 
 
 ### Visual Studio templates for runsettings
@@ -131,17 +132,27 @@ Using the runsettings should be like:
 
 Setting this may give more stable results when you have complex data driven/parametrized tests.  However, when this is set selecting a single test within such a group, means that **all** tests in that group is executed.
 
+Note that this often has to be set together with [UseNUnitIdforTestCaseId](####UseNUnitIdforTestCaseId)
+
 *(From version 3.16.1)*
 
 #### UseNUnitIdforTestCaseId
 
-The deafult setting, false, causes the VSTest Testcase ID to be based on the NUnit fullname proeprty, which is nearly equal to a FullyQualifiedName.  The fullname is alse set into the Tescase FullyQualifiedName property.
+The default setting is false, causes the VSTest Testcase ID to be based on the NUnit fullname property, which is nearly equal to a FullyQualifiedName.  The fullname is alse set into the Testcase FullyQualifiedName property.
 
 By setting this property true, it shifts to using the NUnit id as the basis for the testcase id.  This may in certain cases give more stable results, and are more correct.  
 
 However, it has been seen to also have adverse effects, so use with caution.
 
 *(From version 3.16.1)*
+
+#### ConsoleOut
+
+When set to 1, default, will send Console standard output to the Visual Studio Output/Test window, and also with dotnet test, it will appear here. (Note: You have to use the '-v n' option)
+
+Disable this by setting it to 0, which is also the default for version earlier than 3.17.0.
+
+*(From version 3.17.0)*
 
 #### Some further information on directories (From [comment on issue 575](https://github.com/nunit/nunit3-vs-adapter/issues/575#issuecomment-445786421) by [Charlie](https://github.com/CharliePoole) )
 
