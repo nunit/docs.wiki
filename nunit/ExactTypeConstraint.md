@@ -19,6 +19,6 @@ Is.TypeOf<T>()
 Assert.That("Hello", Is.TypeOf(typeof(string)));
 Assert.That("Hello", Is.Not.TypeOf(typeof(int)));
 
-Assert.That("World", Is.TypeOf<string>();
+Assert.That("World", Is.TypeOf<string>());
 ```
 
