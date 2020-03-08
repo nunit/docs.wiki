@@ -3,7 +3,7 @@ The required root element for any NUnit 3.0 test result file.
  * **Containing Elements:** None
  * **Contained Elements:** [`<command-line>`](#command-line), [`<filter>`](#filter), [`<test-suite>`](#test-suite)
  * **Attributes:**
-    * **id** The unique ID of this test. For the test-run, it is hard-coded as "2".
+    * **id** The unique ID of this test.
     * **testcasecount** The number of test cases contained in this test run.
     * **result** The basic result of the test. May be Passed, Failed, Inconclusive or Skipped.
     * **total** The total number of test cases executed in the run. This may be less than the testcasecont due to filtering of tests.
