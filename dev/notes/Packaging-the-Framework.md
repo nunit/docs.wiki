@@ -96,6 +96,12 @@ The [Release Notes](https://github.com/nunit/docs/wiki/Release-Notes) section of
 
 For any significant changes to how NUnit is used or what it does, the appropriate pages of the documentation should be updated or new pages created. If you do this in advance of the release (which is actually a good idea) you should do it in a way that the new documentation is not visible until the release is actually made.
 
+#### Regenerate the Public API Files
+
+TODO: Add detail during the next release...
+
+During each release, we will have to manually delete the entire contents of each of the eight Shipped/Unshipped files, then use the light bulb fix on the warnings in the error list to repopulate the Unshipped files, then cut the contents of each Unshipped file and paste
+
 #### Push All Changes
 
 If you made any changes to the files in git as part of the preceding steps. Make sure you have pushed them and they have been reviewed in the PR.
