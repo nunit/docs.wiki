@@ -1,4 +1,20 @@
 
+#### NUnit3 Test Adapter for Visual Studio - Version 3.17.0-beta.01 - April 19, 2020
+
+##### Features and Enhancements
+
+* [675](https://github.com/nunit/nunit3-vs-adapter/issues/675) Ability to set StopOnError via .runsettings
+* [723](https://github.com/nunit/nunit3-vs-adapter/issues/723) and [735](https://github.com/nunit/nunit3-vs-adapter/issues/735)  CodeFilePath like in nunit2 and TestCaseData: Missing Feature "Jump to File"
+
+##### Resolved issues/bugs
+
+* [301](https://github.com/nunit/nunit3-vs-adapter/issues/301) Issue Revisited: Console Output
+* [343](https://github.com/nunit/nunit3-vs-adapter/issues/343) Console.WriteLine() does not write to console when running`dotnet test`
+* [697](https://github.com/nunit/nunit3-vs-adapter/issues/697) Test adapter props files should not add assemblies to Content ItemGroup
+* [737](https://github.com/nunit/nunit3-vs-adapter/issues/737) An assembly specified in the application dependencies manifest was not found
+
+----
+
 #### NUnit3 Test Adapter for Visual Studio - Version 3.16.1 - January 16, 2020
 
 This release is a hotfix release intended to fix three major issues:
