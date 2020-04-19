@@ -30,6 +30,7 @@ The following options are available:
 |[UseParentFQNForParametrizedTests](#UseParentFQNForParametrizedTests)|bool|Enable parent as FQN for parametrized tests|false|
 |[UseNUnitIdforTestCaseId](#UseNUnitIdforTestCaseId)|bool|Uses NUnit test id as VSTest Testcase Id, instead of FUllyQualifiedName|false|
 |[ConsoleOut](#ConsoleOut)|int|Sends standard console output to the output window|1|
+|[StopOnError]("StopOnError)|bool|Stops on first error|false|
 
 
 ### Visual Studio templates for runsettings
@@ -151,6 +152,16 @@ However, it has been seen to also have adverse effects, so use with caution.
 When set to 1, default, will send Console standard output to the Visual Studio Output/Test window, and also with dotnet test, it will appear here. (Note: You have to use the '-v n' option)
 
 Disable this by setting it to 0, which is also the default for version earlier than 3.17.0.
+
+See [Issue 343](https://github.com/nunit/nunit3-vs-adapter/issues/343) for more information and discussion
+
+*(From version 3.17.0)*
+
+#### StopOnError
+
+When enabled (set to true), the tests will stop after the first test failed.  Useful when working with a system with many tests running for a long time, where a few fails.  It can then speed up by stopping at the first one.
+
+See [Issue 675](https://github.com/nunit/nunit3-vs-adapter/issues/675) for more information and discussion
 
 *(From version 3.17.0)*
 

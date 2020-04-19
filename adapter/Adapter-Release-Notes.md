@@ -1,6 +1,11 @@
 
 #### NUnit3 Test Adapter for Visual Studio - Version 3.17.0-beta.01 - April 19, 2020
 
+This is the first beta release published on [Nuget](https://nuget.org).
+
+It contains new features and some bugfixes.
+
+
 ##### Features and Enhancements
 
 * [675](https://github.com/nunit/nunit3-vs-adapter/issues/675) Ability to set StopOnError via .runsettings
