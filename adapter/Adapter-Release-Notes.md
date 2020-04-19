@@ -1,5 +1,5 @@
 
-#### NUnit3 Test Adapter for Visual Studio - Version 3.17.0-beta.01 - April 19, 2020
+#### NUnit3 Test Adapter for Visual Studio - Version 3.17.0-beta.1 - April 19, 2020
 
 This is the first beta release published on [Nuget](https://nuget.org).
 
