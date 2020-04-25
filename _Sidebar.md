@@ -4,6 +4,7 @@
 * **[[NUnit Xamarin Runners|NUnit-Xamarin-Runners]]**
 * **[[VS Test Adapter|Visual-Studio-Test-Adapter]]**
 * **[[VS Test Generator|Visual-Studio-Test-Generator]]**
+* **[[NUnit Analyzers|NUnit-Analyzers]]**
 
 ### Related Project Links
 * **[NUnit Gui](https://github.com/CharliePoole/nunit-gui/wiki)**

@@ -14,6 +14,7 @@
   * [[Release Notes V2|AdapterV2 Release Notes]]
   * [[License|Adapter License]]
 * **[[VS Test Generator|Visual-Studio-Test-Generator]]**
+* **[[NUnit Analyzers|NUnit-Analyzers]]**
 
 ### Related Project Links
 * **[NUnit Gui](https://github.com/CharliePoole/nunit-gui/wiki)**

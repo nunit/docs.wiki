@@ -7,7 +7,8 @@
   * [[Getting Started in VS for Mac|Getting-Started-in-Visual-Studio-for-Mac]]
 * **[[VS Test Adapter|Visual-Studio-Test-Adapter]]**
 * **[[VS Test Generator|Visual-Studio-Test-Generator]]**
-  
+* **[[NUnit Analyzers|NUnit-Analyzers]]**
+
 ### Related Project Links
 * **[NUnit Gui](https://github.com/CharliePoole/nunit-gui/wiki)**
 * **[NUnit Project Editor](https://github.com/CharliePoole/nunit-project-editor/wiki/Project-Editor)**
