@@ -21,7 +21,7 @@ This table lists all the attributes supported by NUnit.
 | [[NonTestAssembly Attribute]]     | Specifies that the assembly references the NUnit framework, but that it does not contain tests. |
 | [[OneTimeSetUp Attribute]]        | Identifies methods to be called once prior to any child tests. |
 | [[OneTimeTearDown Attribute]]     | Identifies methods to be called once after all child tests. |
-| [[Order Attribute]]               | Specifies the order in which decorated test should be run (against others). |
+| [[Order Attribute]]               | Specifies the order in which decorated test should be run within the containing fixture or suite. |
 | [[Pairwise Attribute]]            | Generate test cases for all possible pairs of the values provided. |
 | [[Parallelizable Attribute]]      | Indicates whether test and/or its descendants can be run in parallel. |
 | [[Platform Attribute]]            | Specifies platforms for which a test or fixture should be run. |
