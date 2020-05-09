@@ -8,6 +8,7 @@
   * [[Resources]]
   * [[Known Problems]]
   * [[Tips and Tricks]]
+  * [[Supported Frameworks|Adapter-SupportedFrameworks]]
   * [[Debugging the adapter|Debugging]]
   * [[Debugger Source-Stepping|Adapter Source-Stepping]]
   * [[Release Notes V3|Adapter Release Notes]]
