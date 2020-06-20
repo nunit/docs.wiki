@@ -9,7 +9,7 @@ This wiki contains the documentation for all active NUnit projects as well as de
  * [[NUnit Analyzers|NUnit-Analyzers]] covers the NUnit Analyzers for NUnit V3.
 
 #### Related Project Links
- * [NUnit Gui](https://github.com/CharliePoole/nunit-gui/wiki) covers the new NUnit 3 GUI.
+ * [TestCentric Gui](https://github.com/TestCentric/testcentric-gui/wiki) covers the new TestCentric GUI runner for NUnit.
  * [Project Editor](http://github.com/CharliePoole/nunit-project-editor/wiki/Project-Editor) covers the Windows program for creating and editing `.nunit` project files.
 
 #### Developer Documentation
