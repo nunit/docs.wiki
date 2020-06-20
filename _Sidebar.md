@@ -8,7 +8,7 @@
 
 ### Related Project Links
 * **[TestCentric Gui](https://github.com/TestCentric/testcentric-gui/wiki)**
-* **[NUnit Project Editor](https://github.com/CharliePoole/nunit-project-editor/wiki/Project-Editor)**
+* **[NUnit Project Editor](https://github.com/nunit-legacy/nunit-project-editor/wiki/Project-Editor)**
 
 ### Developer Info
 
