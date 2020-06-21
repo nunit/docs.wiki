@@ -5,7 +5,7 @@
 * **[[VS Test Adapter|Visual-Studio-Test-Adapter]]**
 * **[[VS Test Generator|Visual-Studio-Test-Generator]]**
   * [[Installation|TestGenerator Installation]]
-  * [[Release Notes VS2017|TestGenerator-Release-Notes]]
+  * [[Release Notes VS2017/2019|TestGenerator-Release-Notes]]
   * [[Release Notes VS2015|TestGenerator-Release-Notes-VS2015]]
 * **[[NUnit Analyzers|NUnit-Analyzers]]**
 
