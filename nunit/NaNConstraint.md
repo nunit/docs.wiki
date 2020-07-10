@@ -1,21 +1,3 @@
-**NaNConstraint** tests that a value is floating-point NaN.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-NaNConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.NaN
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(aDouble, Is.NaN);
-Assert.That(aDouble, Is.Not.NaN);
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/NaNConstraint.html>

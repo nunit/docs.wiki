@@ -1,14 +1,3 @@
-#### Internals
- * [[Architectural Overview]]
- * [[NUnit APIs]]
-   * [[Test Engine API]]
-   * [[Engine Driver API]]
-   * [[Framework API]]
- * [[Framework Design]]
- * [[Active Attributes]]
- * [[Internal Trace]]
- * [[NUnit Agent]]
- * [[Attribute Hierarchy]]
- * [[Test Discovery And Execution]]
- * [[Engine Extensibility]]
+This content has moved to the new <https://docs.nunit.org> site.
 
+Direct link: <https://docs.nunit.org/articles/nunit/technical-notes/nunit-internals/NUnit-Internals.html>

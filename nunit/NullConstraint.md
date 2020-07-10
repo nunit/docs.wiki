@@ -1,21 +1,3 @@
-**NullConstraint** tests that a value is null.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-    NullConstraint()
-```
-
-#### Syntax
-
-```C#
-    Is.Null
-```
-
-#### Examples of Use
-
-```C#
-   Assert.That(anObject, Is.Null);
-   Assert.That(anObject, Is.Not.Null);
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/NullConstraint.html>
