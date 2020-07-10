@@ -1,22 +1,3 @@
-**XmlSerializableConstraint** tests whether an object is serializable in XML format.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-XmlSerializableConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.XmlSerializable
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(someObject, Is.XmlSerializable));
-```
-
-#### See also...
- * [[BinarySerializableConstraint]]
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/XmlSerializableConstraint.html>

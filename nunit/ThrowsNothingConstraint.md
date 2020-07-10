@@ -1,19 +1,3 @@
-**ThrowsNothingConstraint** asserts that the delegate passed as its argument does not throw an exception.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-ThrowsNothingConstraint()
-```
-
-#### Syntax
-
-```C#
-Throws.Nothing
-```
-
-#### Example of Use
-
-```C#
-Assert.That(() => SomeMethod(actual), Throws.Nothing);
-```
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/ThrowsNothingConstraint.html>

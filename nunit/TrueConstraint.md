@@ -1,20 +1,3 @@
-**TrueConstraint** tests that a value is true.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-TrueConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.True
-```
-
-#### Example of Use
-
-```C#
-Assert.That(condition, Is.True);
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/TrueConstraint.html>

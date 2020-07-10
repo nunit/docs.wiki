@@ -1,12 +1,3 @@
-* [[Runtime Selection]]
-* [[Platform Selection]]
-* [[Assembly Isolation]]
-* [[Configuration Files]]
-* [[XML Formats]]
-* [[Visual Studio Support]]
-* [[SetUp and TearDown]]
-* [[Parameterized Tests]]
-* [[Addin Replacement in the Framework]]
-* [[Counting Tests]]
-* [[Framework Parallel Test Execution]]
-* [[Engine Parallel Test Execution]]
+This content has moved to the new <https://docs.nunit.org> site.
+
+Direct link: <https://docs.nunit.org/articles/nunit/technical-notes/usage/Usage-Notes.html>

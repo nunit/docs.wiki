@@ -1,20 +1,3 @@
-**UniqueItemsConstraint** tests that an array, collection or other IEnumerable is composed
-of unique items with no duplicates.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-UniqueItemsConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.Unique
-```
-
-#### Example of Use
-
-```C#
-Assert.That(collection, Is.Unique);
-```
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/UniqueItemsConstraint.html>
