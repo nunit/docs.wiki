@@ -1,13 +1,3 @@
-The `IImplyFixture` interface is an empty interface, used solely as a marker:
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-public interface IImplyFixture
-{
-}
-```
-
-If a class contains any method with an attribute that implements this interface, that class is treated as an NUnit TestFixture without any `TestFixture` attribute being specified. The following NUnit attributes currently implement this interface:
-* `TestAttribute`
-* `TestCaseAttribute`
-* `TestCaseSourceAttribute`
-* `TheoryAttribute`
+Direct link: <https://docs.nunit.org/articles/nunit/extending-nunit/IImplyFixture-Interface.html>

@@ -1,24 +1,3 @@
-**InstanceOfTypeConstraint** tests that an object is of the type supplied or a derived type.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-InstanceOfTypeConstraint(Type)
-```
-
-#### Syntax
-
-```C#
-Is.InstanceOf(Type)
-Is.InstanceOf<T>()
-```
-
-#### Examples of Use
-
-```C#
-Assert.That("Hello", Is.InstanceOf(typeof(string)));
-Assert.That(5, Is.Not.InstanceOf(typeof(string)));
-
-Assert.That(5, Is.Not.InstanceOf<string>());
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/InstanceOfTypeConstraint.html>
