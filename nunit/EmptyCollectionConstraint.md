@@ -1,22 +1,3 @@
-The **EmptyCollectionConstraint** tests if a Collection or other `IEnumerable` is empty. An `ArgumentException` is thrown if the actual value is not an `IEnumerable` or is null. 
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-EmptyCollectionConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.Empty
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(new int[] { }, Is.Empty);
-Assert.That(new int[] { 1, 2, 3 }, Is.Not.Empty);
-```
-
-**Note:** `Is.Empty` actually creates an `EmptyConstraint`. Subsequently applying it to an `IEnumerable` or `ICollection` causes an `EmptyCollectionConstraint` to be created.
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/EmptyCollectionConstraint.html>

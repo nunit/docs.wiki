@@ -1,22 +1,3 @@
-The **EmptyStringConstraint** tests if a string is empty.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-EmptyStringConstraint()
-```
- 
-#### Syntax
-
-```C#
-Is.Empty
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(string.Empty, Is.Empty);
-Assert.That("A String", Is.Not.Empty);
-```
-
-**Note:** `Is.Empty` actually creates an `EmptyConstraint`. Subsequently applying it to a `string` causes an `EmptyStringConstraint` to be created.
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/EmptyStringConstraint.html>

@@ -1,22 +1,3 @@
-The **EmptyDirectoryConstraint** tests if a Directory is empty.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-EmptyDirectoryConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.Empty
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(new DirectoryInfo(actual), Is.Empty);
-Assert.That(new DirectoryInfo(actual), Is.Not.Empty);
-```
-
-**Note:** `Is.Empty` actually creates an `EmptyConstraint`. Subsequently applying it to a `DirectoryInfo` causes an `EmptyDirectoryConstraint` to be created.
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/EmptyDirectoryConstraint.html>
