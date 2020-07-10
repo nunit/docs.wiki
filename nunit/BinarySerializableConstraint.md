@@ -1,23 +1,3 @@
-`BinarySerializableConstraint` tests whether an object is serializable in binary format.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-BinarySerializableConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.BinarySerializable
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(someObject, Is.BinarySerializable));
-```
-
-#### See also...
- * [[XmlSerializableConstraint]]
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/BinarySerializableConstraint.html>

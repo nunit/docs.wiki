@@ -1,21 +1,3 @@
-**CollectionSupersetConstraint** tests that one `IEnumerable` is a superset of another. If the actual value passed does not implement `IEnumerable`, an exception is thrown.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-CollectionSupersetConstraint(IEnumerable)
-```
-
-#### Syntax
-
-```C#
-Is.SupersetOf(IEnumerable)
-```
-
-#### Example of Use
-
-```C#
-int[] iarray = new int[] { 1, 2, 3 };
-Assert.That(iarray, Is.SupersetOf(new int[] { 1, 3 }));
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/CollectionSupersetConstraint.html>

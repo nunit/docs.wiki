@@ -1,21 +1,3 @@
-**CollectionSubsetConstraint** tests that one `IEnumerable` is a subset of another. If the actual value passed does not implement `IEnumerable`, an exception is thrown.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-CollectionSubsetConstraint(IEnumerable)
-```
-
-#### Syntax
-
-```C#
-Is.SubsetOf(IEnumerable)
-```
-
-#### Example of Use
-
-```C#
-int[] iarray = new int[] { 1, 3 };
-Assert.That(iarray, Is.SubsetOf(new int[] { 1, 2, 3 }));
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/CollectionSubsetConstraint.html>

@@ -1,28 +1,3 @@
-**CollectionEquivalentConstraint** tests that two `IEnumerables` are equivalent - that they contain
-the same items, in any order. If the actual value passed does not implement `IEnumerable` an exception is thrown.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-CollectionEquivalentConstraint(IEnumerable other)
-```
-
-#### Syntax
-
-```C#
-Is.EquivalentTo(IEnumerable other)
-```
-
-#### Examples of Use
-
-```C#
-int[] iarray = new int[] { 1, 2, 3 };
-string[] sarray = new string[] { "a", "b", "c" };
-Assert.That(new string[] { "c", "a", "b" }, Is.EquivalentTo(sarray));
-Assert.That(new int[] { 1, 2, 2 }, Is.Not.EquivalentTo(iarray));
-```
-
-#### Notes
-
-1. To compare items in order, use Is.EqualTo().
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/CollectionEquivalentConstraint.html>
