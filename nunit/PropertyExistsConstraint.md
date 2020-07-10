@@ -1,23 +1,3 @@
-The `PropertyExistsConstraint` tests for the existence of a named property on an object.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-PropertyExistsConstraint(string name)
-```
-
-#### Syntax
-
-```C#
-Has.Property(string)
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(someObject, Has.Property("Version"));
-```
-
-#### See also...
- * [[PropertyConstraint]]
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/PropertyExistsConstraint.html>
