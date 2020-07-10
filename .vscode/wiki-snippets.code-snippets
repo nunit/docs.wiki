@@ -20,6 +20,7 @@
 		"prefix": "red",
 		"body": ["This content has moved to the new <https://docs.nunit.org> site.",
 			"",
-			"Direct link: <${CLIPBOARD}>"]
+			"Direct link: <${CLIPBOARD}>",
+			""]
 	}
 }
