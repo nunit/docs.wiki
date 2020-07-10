@@ -1,22 +1,3 @@
-**AssignableFromConstraint** tests that one type is assignable from another
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-AssignableFromConstraint(Type)
-```
-
-#### Syntax
-
-```C#
-Is.AssignableFrom(Type)
-Is.AssignableFrom<T>()
-```
-
-#### Examples of Use
-
-```C#
-Assert.That("Hello", Is.AssignableFrom(typeof(string)));
-Assert.That(5, Is.Not.AssignableFrom(typeof(string)));
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/AssignableFromConstraint.html>

@@ -1,21 +1,3 @@
-**AssignableToConstraint** tests that one type is assignable to another
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-AssignableToConstraint(Type)
-```
-
-#### Syntax
-
-```C#
-Is.AssignableTo(Type)
-Is.AssignableTo<T>()
-```
-
-#### Examples of Use
-
-```C#
-Assert.That("Hello", Is.AssignableTo(typeof(object)));
-Assert.That(5, Is.Not.AssignableTo(typeof(string)));
-```
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/AssignableToConstraint.html>

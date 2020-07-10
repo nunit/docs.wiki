@@ -1,23 +1,3 @@
-**AttributeExistsConstraint** tests for the existence of an attribute on a Type.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-AttributeExistsConstraint(Type type)
-```
-
-#### Syntax
-
-```C#
-Has.Attribute(typeof(TestFixtureAttribute))
-Has.Attribute<TestFixtureAttribute>()
-```
-
-
-#### Examples of Use
-
-
-```C#
-Assert.That(someObject, Has.Attribute(typeof(TestFixtureAttribute)));
-Assert.That(someObject, Has.Attribute<TestFixtureAttribute>());
-```
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/AttributeExistsConstraint.html>

@@ -1,17 +1,3 @@
-**Assert.True** and **Assert.IsTrue** test that the specified condition is true.
-The two forms are provided for compatibility with past versions of NUnit and
-NUnitLite.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.True(bool condition);
-Assert.True(bool condition, string message, params object[] parms);
-
-Assert.IsTrue(bool condition);
-Assert.IsTrue(bool condition, string message, params object[] parms);
-```
-
-You may also use **Assert.That** with a boolean argument to achieve the
-same result.
-
-#### See also...
- * [Condition Constraints](constraints#condition-constraints)
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.True.html>
