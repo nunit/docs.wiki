@@ -1,1 +1,3 @@
-The TextFixtureTearDown attribute has been deprecated, use [[OneTimeTearDown Attribute]] instead.
+This content has moved to the new <https://docs.nunit.org> site.
+
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/attributes/testfixtureteardown.html>

@@ -1,36 +1,3 @@
-**StartsWithConstraint** tests for an initial string.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-StartsWithConstraint(string expected)
-```
-
-#### Syntax
-
-```C#
-Does.StartWith(string expected)
-StartsWith(string expected)
-```
-
-#### Modifiers
-
-```C#
-...IgnoreCase
-```
-
-#### Examples of Use
-
-```C#
-string phrase = "Make your tests fail before passing!"
-
-Assert.That(phrase, Does.StartWith("Make"));
-Assert.That(phrase, Does.Not.StartWith("Break"));
-```
-
-#### Notes
-
-1. **StartsWith** may appear only in the body of a constraint 
-   expression or when the inherited syntax is used.
-
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/StartsWithConstraint.html>

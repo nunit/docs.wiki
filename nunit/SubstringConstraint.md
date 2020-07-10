@@ -1,30 +1,3 @@
-**SubstringConstraint** tests for a substring.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-SubstringConstraint(string expected)
-```
-
-#### Syntax
-
-```C#
-Does.Contain(string expected)
-```
-
-#### Modifiers
-
-```C#
-...IgnoreCase
-```
-
-#### Examples of Use
-
-```C#
-string phrase = "Make your tests fail before passing!"
-
-Assert.That(phrase, Does.Contain("tests fail"));
-Assert.That(phrase, Does.Not.Contain("tests pass"));
-Assert.That(phrase, Does.Contain("make").IgnoreCase);
-```
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/SubstringConstraint.html>

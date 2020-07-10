@@ -1,6 +1,3 @@
-Samples of NUnit usage are available in each of the languages listed below.
+This content has moved to the new <https://docs.nunit.org> site.
 
-* [C# Samples](https://github.com/nunit/nunit-csharp-samples)
-* [VB.NET Samples](https://github.com/nunit/nunit-vb-samples)
-* [F# Samples](https://github.com/nunit/nunit-fsharp-samples)
-* [C++ Samples](https://github.com/nunit/nunit-cpp-samples)
+Direct link: <https://docs.nunit.org/articles/nunit/getting-started/samples.html>
