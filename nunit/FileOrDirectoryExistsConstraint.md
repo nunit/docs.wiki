@@ -1,33 +1,3 @@
-**FileOrDirectoryExistsConstraint** tests that a File or Directory exists.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-FileOrDirectoryExistsConstraint()
-```
-
-#### Syntax
-
-```C#
-Does.Exist
-Does.Not.Exist
-```
-
-#### Modifiers
-
-```C#
-IgnoreDirectories
-IgnoreFiles
-```
-
-#### Examples of Use
-
-```C#
-Assert.That(fileStr, Does.Exist);
-Assert.That(dirStr, Does.Exist);
-Assert.That(fileStr, Does.Not.Exist);
-Assert.That(dirStr, Does.Not.Exist);
-
-Assert.That(new FileInfo(fileStr), Does.Exist);
-Assert.That(new DirectoryInfo(dirStr), Does.Exist);
-```
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/FileOrDirectoryExistsConstraint.html>

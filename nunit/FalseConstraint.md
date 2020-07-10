@@ -1,21 +1,3 @@
-**FalseConstraint** tests that a value is false.
+This content has moved to the new <https://docs.nunit.org> site.
 
-#### Constructor
-
-```C#
-FalseConstraint()
-```
-
-#### Syntax
-
-```C#
-Is.False
-```
-
-#### Example of Use
-
-```C#
-Assert.That(condition, Is.False);
-```
-
-
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/constraints/FalseConstraint.html>
