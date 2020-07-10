@@ -1,13 +1,3 @@
-**Assert.AreNotEqual** tests whether the two arguments are unequal.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.AreNotEqual(object expected, object actual);
-Assert.AreNotEqual(object expected, object actual,
-                   string message, params object[] parms);
-```
-
-See [[Assert.AreEqual]] for details of how NUnit performs equality comparisons.
-
-#### See also...
- * [[Assert.AreEqual]]
- * [Equal Constraint](EqualConstraint)
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.AreNotEqual.html>
