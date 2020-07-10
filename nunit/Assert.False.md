@@ -1,14 +1,3 @@
-**Assert.False** and **Assert.IsFalse** test that the specified condition is false.
-The two forms are provided for compatibility with past versions of NUnit and
-NUnitLite.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.False(bool condition);
-Assert.False(bool condition, string message, params object[] parms);
-
-Assert.IsFalse(bool condition);
-Assert.IsFalse(bool condition, string message, params object[] parms);
-```
-
-#### See also...
- * [Condition Constraints](Constraints#condition-constraints)
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.False.html>

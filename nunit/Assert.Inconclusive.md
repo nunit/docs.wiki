@@ -1,14 +1,3 @@
-The **Assert.Inconclusive** method indicates that the test could not be
-completed with the data available. It should be used in situations where
-another run with different data might run to completion, with either a
-success or failure outcome.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.Inconclusive();
-Assert.Inconclusive(string message, params object[] parms);
-```
-
-#### See also...
- * [[Assert.Pass]]
- * [[Assert.Fail]]
- * [[Assert.Ignore]]
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.Inconclusive.html>

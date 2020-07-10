@@ -1,9 +1,3 @@
-**Assert.IsNaN** tests that the specified double value is NaN.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.IsNaN(double aDouble);
-Assert.IsNaN(double aDouble, string message, params object[] parms);
-```
-
-#### See also...
- * [Condition Constraints](constraints#condition-constraints)
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.IsNaN.html>

@@ -1,12 +1,3 @@
-**Assert.DoesNotThrowAsync** verifies that the delegate provided as an argument 
-does not throw an exception. See [[Assert.DoesNotThrow]] for synchronous code.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-void Assert.DoesNotThrowAsync(AsyncTestDelegate code);
-void Assert.DoesNotThrowAsync(AsyncTestDelegate code,
-                              string message, params object[] parms);
-```
-
-#### See also...
- * [[Assert.ThrowsAsync]]
- * [[ThrowsConstraint]]
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.DoesNotThrowAsync.html>

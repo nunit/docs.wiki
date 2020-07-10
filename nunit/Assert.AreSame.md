@@ -1,10 +1,3 @@
-**Assert.AreSame** tests that the two arguments reference the same object.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.AreSame(object expected, object actual);
-Assert.AreSame(object expected, object actual,
-               string message, params object[] parms);
-```
-
-#### See also...
- * [SameAs Constraint](SameAsConstraint)
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.AreSame.html>

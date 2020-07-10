@@ -1,11 +1,3 @@
-**Assert.Contains** is used to test whether an object is contained in a
-collection.
+This content has moved to the new <https://docs.nunit.org> site.
 
-```C#
-Assert.Contains(object anObject, ICollection collection);
-Assert.Contains(object anObject, ICollection collection,
-                string message, params object[] parms);
-```
-
-#### See also...
- * [[CollectionContainsConstraint]]
+Direct link: <https://docs.nunit.org/articles/nunit/writing-tests/assertions/classic-assertions/Assert.Contains.html>
